@@ -1,0 +1,121 @@
+\documentclass[12pt,a4paper]{article}
+
+% ==================================
+% PACKAGES
+% ==================================
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{lmodern}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{graphicx}
+\usepackage{tikz}
+\usepackage{listings}
+\usepackage{float}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{hyperref}
+\usepackage{csquotes}
+\usepackage{biblatex}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{makecell}
+
+% ==================================
+% PAGE SETTINGS
+% ==================================
+
+\geometry{
+    a4paper,
+    margin=2.5cm
+}
+
+%\onehalfspacing
+% ==================================
+% REFERENCES
+% ==================================
+
+\addbibresource{references.bib}
+
+% ==================================
+% DOCUMENT INFORMATION
+% ==================================
+
+\title{\textbf{Lab05}}
+\author{Alexander Olofsson}
+\date{\today}
+
+\begin{document}
+
+% ==================================
+% TITLE PAGE
+% ==================================
+
+\begin{titlepage}
+    \centering
+
+    \begin{tikzpicture}[remember picture,overlay]
+        \node[anchor=north west,inner sep=0]
+            at ([xshift=1.5cm,yshift=-1.5cm]current page.north west)
+            {\includegraphics[width=4cm]{hkr-logo.png}};
+    \end{tikzpicture}
+
+    \vspace*{3cm}
+
+    {\Huge \textbf{Laboratory report 5:}}\\[0.5cm]
+
+    {\Large Data Structure and File I/O Development}\\[2cm]
+
+    Alexander Olofsson\\[0.3cm]
+    DT104A HT26\\[0.3cm]
+    Högskolan i Kristianstad\\[1cm]
+    \today\\[0.3cm]
+
+    \vfill
+
+    {\large \today}
+
+\end{titlepage}
+
+% ==================================
+% ABSTRACT
+% ==================================
+
+\pagenumbering{roman}
+
+\section*{Abstract}
+\addcontentsline{toc}{section}{Abstract}
+
+This lab is to provide practices on data structures and file i/o. 
+The objectives include designing the memory efficient data structure,
+time efficient functions for a resource limited embedded system.
+
+% ==================================
+% TABLE OF CONTENTS
+% ==================================
+
+\newpage
+\tableofcontents
+\newpage
+\pagenumbering{arabic}
+
+\section{code}
+
+\subsection{Collecting sensor records}
+For creating and saving the data to a binary file, the thought behind this program was to have it runnig alongside the main
+program.
+\lstinputlisting[language=C, breaklines=true, frame=single, deletecomment={[l]//}, caption={Collect sensor records}]{../collect-sensor-records.c}
+
+\subsection{Reading sensor records}
+Running the two functions in main, each function takes the file where collect-sensor-record.c has generated 
+its data. Previous testcase for the bit-field can be seen in comments.
+\lstinputlisting[language=C, breaklines=true, frame=single, deletecomment={[l]//}, caption={Read and process sensor records}]{../main.c}
+
+\section{Conclusion}
+
+\end{document}
