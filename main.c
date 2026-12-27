@@ -133,10 +133,10 @@ void temp_warnings(const char *filename) {
     }
 
     printf("Highest temperature\tSensor id\n");
-    printf("%d\t%d\n", warning_sensor_temp.temperature, warning_sensor_temp.sensor_id);
+    printf("%d\t\t\t%d\n", warning_sensor_temp.temperature, warning_sensor_temp.sensor_id);
     
     printf("Highest humidity\tSensor id\n");
-    printf("%d\t%d\n\n", warning_sensor_temp.humidity, warning_sensor_temp.sensor_id);
+    printf("%d\t\t\t%d\n\n", warning_sensor_temp.humidity, warning_sensor_temp.sensor_id);
 
     free(temp);
 }

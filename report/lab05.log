@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.11)  26 DEC 2026 17:26
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (TeX Live 2026) (preloaded format=pdflatex 2026.9.11)  27 DEC 2026 13:08
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -949,7 +949,7 @@ Package biblatex Info: ... file 'lab05.bbl' found.
 Package biblatex Info: Reference section=0 on input line 53.
 Package biblatex Info: Reference segment=0 on input line 53.
 Package babel Info: Main language set to 'english'.
-<hkr-logo.png, id=27, 1003.75pt x 271.0125pt>
+<hkr-logo.png, id=31, 1003.75pt x 271.0125pt>
 File: hkr-logo.png Graphic file (type png)
 <use hkr-logo.png>
 Package pdftex.def Info: hkr-logo.png  used on input line 65.
@@ -957,38 +957,42 @@ Package pdftex.def Info: hkr-logo.png  used on input line 65.
  [1
 
 {c:/texlive/2026/texmf-var/fonts/map/pdftex/updmap/pdftex.map}{c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc} <./hkr-logo.png (PNG copy)>] [1] (./lab05.toc
-LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 4.
+LaTeX Font Info:    Trying to load font information for OT1+lmr on input line 5.
  (c:/texlive/2026/texmf-dist/tex/latex/lm/ot1lmr.fd
 File: ot1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 4.
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 5.
  (c:/texlive/2026/texmf-dist/tex/latex/lm/omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 4.
+LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 5.
  (c:/texlive/2026/texmf-dist/tex/latex/lm/omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
-LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 4.
+LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 5.
  (c:/texlive/2026/texmf-dist/tex/latex/lm/omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <12> on input line 4.
+(Font)              <12> on input line 5.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 4.
+(Font)              <8> on input line 5.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 4.
+(Font)              <6> on input line 5.
 )
 \tf@toc=\write6
 \openout6 = `lab05.toc'.
 
- [2] (c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
+ [2]
+LaTeX Font Info:    Trying to load font information for T1+lmtt on input line 107.
+ (c:/texlive/2026/texmf-dist/tex/latex/lm/t1lmtt.fd
+File: t1lmtt.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
+) (c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
 File: lstlang1.sty 2025/11/14 1.11b listings language file
 ) (c:/texlive/2026/texmf-dist/tex/latex/listings/lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
 )
-Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 112.
+Package hyperref Info: bookmark level for unknown lstlisting defaults to 0 on input line 114.
  (../collect-sensor-records.c
 LaTeX Font Info:    Trying to load font information for TS1+lmr on input line 7.
  (c:/texlive/2026/texmf-dist/tex/latex/lm/ts1lmr.fd
@@ -997,31 +1001,43 @@ File: ts1lmr.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 pdfTeX warning (ext4): destination with the same identifier (name{page.1}) has been already used, duplicate ignored
 <to be read again> 
                    \relax 
-l.41     // 
-            Storing start time [1{c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}] [2]) (../main.c [3] [4] [5]) [6] (./lab05.aux)
+l.29     if 
+            (now.tv_nsec < sensor_start_time.tv_nsec) [1{c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc}] [2])
+<collect-sensor-records.png, id=140, 135.50626pt x 427.5975pt>
+File: collect-sensor-records.png Graphic file (type png)
+<use collect-sensor-records.png>
+Package pdftex.def Info: collect-sensor-records.png  used on input line 120.
+(pdftex.def)             Requested size: 100.21928pt x 316.24754pt.
+ (../main.c [3] [4 <./collect-sensor-records.png>] [5] [6])
+<main output.png, id=313, 188.95593pt x 511.9125pt>
+File: main output.png Graphic file (type png)
+<use main output.png>
+Package pdftex.def Info: main output.png  used on input line 144.
+(pdftex.def)             Requested size: 116.73338pt x 316.24985pt.
+ [7] [8 <./main output.png>] (./lab05.aux)
  ***********
 LaTeX2e <2026-06-01>
 L3 programming layer <2026-08-10>
  ***********
 Package rerunfilecheck Info: File `lab05.out' has not changed.
-(rerunfilecheck)             Checksum: 063DA984BB0ED78B443ED619F0B78898;601.
+(rerunfilecheck)             Checksum: 92107A831A099FC0EE25F2327C3DDE76;793.
 Package logreq Info: Writing requests to 'lab05.run.xml'.
 \openout1 = `lab05.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 34089 strings out of 467099
- 634383 string characters out of 5412502
- 1697122 words of memory out of 5000000
- 62675 multiletter control sequences out of 15000+600000
- 664203 words of font info for 61 fonts, out of 8000000 for 9000
+ 34163 strings out of 467099
+ 635746 string characters out of 5412502
+ 1699124 words of memory out of 5000000
+ 62740 multiletter control sequences out of 15000+600000
+ 664521 words of font info for 62 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 92i,6n,104p,1241b,2223s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr17.pfb>
-Output written on lab05.pdf (9 pages, 148237 bytes).
+ 92i,8n,104p,1241b,2223s stack positions out of 10000i,1000n,20000p,200000b,200000s
+<c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr12.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr17.pfb><c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt12.pfb>
+Output written on lab05.pdf (11 pages, 191119 bytes).
 PDF statistics:
- 410 PDF objects out of 1000 (max. 8388607)
- 387 compressed objects within 4 object streams
- 270 named destinations out of 1000 (max. 500000)
- 58 words of extra memory for PDF output out of 10000 (max. 10000000)
+ 438 PDF objects out of 1000 (max. 8388607)
+ 406 compressed objects within 5 object streams
+ 275 named destinations out of 1000 (max. 500000)
+ 76 words of extra memory for PDF output out of 10000 (max. 10000000)
 

@@ -444,6 +444,10 @@ INPUT c:/texlive/2026/texmf-dist/tex/latex/lm/omxlmex.fd
 INPUT c:/texlive/2026/texmf-dist/tex/latex/lm/omxlmex.fd
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/lm/lmex10.tfm
 OUTPUT lab05.toc
+INPUT c:/texlive/2026/texmf-dist/tex/latex/lm/t1lmtt.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/lm/t1lmtt.fd
+INPUT c:/texlive/2026/texmf-dist/tex/latex/lm/t1lmtt.fd
+INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmtt12.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/lm/ec-lmbx12.tfm
 INPUT c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
 INPUT c:/texlive/2026/texmf-dist/tex/latex/listings/lstlang1.sty
@@ -459,9 +463,19 @@ INPUT c:/texlive/2026/texmf-dist/tex/latex/lm/ts1lmr.fd
 INPUT c:/texlive/2026/texmf-dist/tex/latex/lm/ts1lmr.fd
 INPUT c:/texlive/2026/texmf-dist/fonts/tfm/public/lm/ts1-lmr12.tfm
 INPUT c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc
+INPUT ./collect-sensor-records.png
+INPUT ./collect-sensor-records.png
+INPUT ./collect-sensor-records.png
+INPUT ./collect-sensor-records.png
+INPUT ./collect-sensor-records.png
 INPUT ../main.c
 INPUT ../main.c
 INPUT ../main.c
+INPUT ./main output.png
+INPUT ./main output.png
+INPUT ./main output.png
+INPUT ./main output.png
+INPUT ./main output.png
 INPUT lab05.aux
 INPUT ./lab05.out
 INPUT ./lab05.out
@@ -470,3 +484,4 @@ OUTPUT lab05.run.xml
 INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmbx12.pfb
 INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr12.pfb
 INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmr17.pfb
+INPUT c:/texlive/2026/texmf-dist/fonts/type1/public/lm/lmtt12.pfb
