@@ -70,32 +70,26 @@ void save_records(const char *filename)
     fclose(file);
 }
 
-int main() {
-    
-    sensor_init();
+void collect_sensor_records(void) {
 
     srand(time(NULL));
-    while(1) {
-        delay(3);
-        for (int i = 0; i < 5; i++)
-        {            
-            record[i].temperature = rand() % 256 - 128;
-            record[i].humidity = rand() % 101;
-            record[i].battery_low = rand() % 2;
-            record[i].error_code = rand() % 8;
-            record[i].timestamp_seconds = get_timestamp_seconds();
-        }
-
-        printf("Temperature: %d\n", record[0].temperature);
-        printf("Humidity: %d\n", record[0].humidity);
-        printf("Battery low: %d\n", record[0].battery_low);
-        printf("Error code: %d\n", record[0].error_code);
-        printf("Timestamp: %d\n\n", record[0].timestamp_seconds);
-        
-        save_records("test.bin");
-                
-        // randomize val for each sensor, keep id
-        //save to binary file
+    delay(1);
+    for (int i = 0; i < 5; i++)
+    {
+        record[i].sensor_id = i + 1;
+        record[i].temperature = rand() % 256 - 128;
+        record[i].humidity = rand() % 101;
+        record[i].battery_low = rand() % 2;
+        record[i].error_code = rand() % 8;
+        record[i].timestamp_seconds = get_timestamp_seconds();
     }
+
+    printf("Temperature: %d\n", record[0].temperature);
+    printf("Humidity: %d\n", record[0].humidity);
+    printf("Battery low: %d\n", record[0].battery_low);
+    printf("Error code: %d\n", record[0].error_code);
+    printf("Timestamp: %d\n\n", record[0].timestamp_seconds);
+
+    save_records("test.bin");
 
 }

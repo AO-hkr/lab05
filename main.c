@@ -3,6 +3,8 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+void collect_sensor_records(void);
+void sensor_init(void);
 
 typedef struct {
     uint8_t sensor_id : 8;//sensor_id 0->255, 2^8, 8bit->256
@@ -132,18 +134,21 @@ void temp_warnings(const char *filename) {
         
     }
 
-    printf("Highest temperature\tSensor id\n");
-    printf("%d\t\t\t%d\n", warning_sensor_temp.temperature, warning_sensor_temp.sensor_id);
+    printf("Highest temperature\tSensor id\ttimestamp\n");
+    printf("%d\t\t\t%d\t\t%u\n", warning_sensor_temp.temperature, warning_sensor_temp.sensor_id, warning_sensor_temp.timestamp_seconds);
     
-    printf("Highest humidity\tSensor id\n");
-    printf("%d\t\t\t%d\n\n", warning_sensor_temp.humidity, warning_sensor_temp.sensor_id);
+    printf("Highest humidity\tSensor id\ttimestamp\n");
+    printf("%d\t\t\t%d\t\t%u\n\n", warning_sensor_hum.humidity, warning_sensor_hum.sensor_id, warning_sensor_hum.timestamp_seconds);
 
     free(temp);
 }
 
 int main() {
+    sensor_init();
+    
     for (int clock = 0; clock < 1000; clock+=3)
     {
+        collect_sensor_records();
         read_records("test.bin");
 
         temp_warnings("test.bin");

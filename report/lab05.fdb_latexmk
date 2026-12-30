@@ -1,14 +1,14 @@
 # Fdb version 4
-["biber lab05"] 1798314392.46111 "lab05.bcf" "lab05.bbl" "lab05" 1798373326.70264 0
-  "lab05.bcf" 1798373326 108148 3482af5e30e047a5cb3937854020a3c6 "pdflatex"
+["biber lab05"] 1798314392.46111 "lab05.bcf" "lab05.bbl" "lab05" 1798640485.01893 0
+  "lab05.bcf" 1798640484 108148 3482af5e30e047a5cb3937854020a3c6 "pdflatex"
   (generated)
   "lab05.bbl"
   "lab05.blg"
   (rewritten before read)
-["pdflatex"] 1798373324.12412 "c:/Users/ALOL0076/Computer_Science/DT104AHT26/lab05/report/lab05.tex" "lab05.pdf" "lab05" 1798373326.70415 0
-  "../collect-sensor-records.c" 1798032771 2569 ebaec3d226a3012cb05ef5554ae67e38 ""
-  "../main.c" 1798313339 3800 5961e633ef5d65e4b24684594b135837 ""
-  "c:/Users/ALOL0076/Computer_Science/DT104AHT26/lab05/report/lab05.tex" 1798373323 5370 bdfa6a87f6a2b6a401d0b66536c0f8e3 ""
+["pdflatex"] 1798640483.06832 "c:/Users/ALOL0076/Computer_Science/DT104AHT26/lab05/report/lab05.tex" "lab05.pdf" "lab05" 1798640485.0195 0
+  "../collect-sensor-records.c" 1798640066 2401 98cf2e8332558bda11d3d943934bf5ba ""
+  "../main.c" 1798640482 4031 a8b9f61837d3ba3851c12c8423b0fd7f ""
+  "c:/Users/ALOL0076/Computer_Science/DT104AHT26/lab05/report/lab05.tex" 1798638797 5442 f6e77b04a8b39af05c62366c083877a3 ""
   "c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ec.enc" 1789116365 2375 baa924870cfb487815765f9094cf3728 ""
   "c:/texlive/2026/texmf-dist/fonts/enc/dvips/lm/lm-ts1.enc" 1789116365 3031 6c4d3515bf7115d8518af1c9ab97ca44 ""
   "c:/texlive/2026/texmf-dist/fonts/map/fontname/texfonts.map" 1789114112 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -196,12 +196,12 @@
   "c:/texlive/2026/texmf.cnf" 1789126152 713 614551405fc44b98efbf516466e3c909 ""
   "collect-sensor-records.png" 1798303690 13504 cdfd6326485c1cd60235964fff4d8216 ""
   "hkr-logo.png" 1796475760 35205 f46785ff1c39aa43cc27a43baa79ac92 ""
-  "lab05.aux" 1798373326 1765 41eeec6fed2215c065c6a82dbca965da "pdflatex"
+  "lab05.aux" 1798640484 1765 87ae3e248632fe4e77b8fb7cbfbdf6e5 "pdflatex"
   "lab05.bbl" 1798314398 486 76d65a242ec496c9b4361af646ff12cb "biber lab05"
-  "lab05.out" 1798373326 793 92107a831a099fc0ee25f2327c3dde76 "pdflatex"
-  "lab05.run.xml" 1798373326 2312 0060105e7c81a400bfbfb39efcdf2c56 "pdflatex"
-  "lab05.tex" 1798373323 5370 bdfa6a87f6a2b6a401d0b66536c0f8e3 ""
-  "lab05.toc" 1798373326 469 b65aa321e1386655a57247c0a480cd1b "pdflatex"
+  "lab05.out" 1798640484 793 92107a831a099fc0ee25f2327c3dde76 "pdflatex"
+  "lab05.run.xml" 1798640484 2312 0060105e7c81a400bfbfb39efcdf2c56 "pdflatex"
+  "lab05.tex" 1798638797 5442 f6e77b04a8b39af05c62366c083877a3 ""
+  "lab05.toc" 1798640484 469 5bfed24b625dfd58c1a81b53ac31d4b2 "pdflatex"
   "main output.png" 1798313172 20745 0a20a4074128fe2cd514c847c16e3112 ""
   (generated)
   "lab05.aux"
